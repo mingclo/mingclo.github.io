@@ -1,12 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ming Chien Lo</title>
+
+    <style>
+        :root {
+            --green: #174C3B;
+            --grey: #F1F2F1;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: grid;
+            place-items: center;
+            background: var(--grey);
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        /* Laptop layout */
+        main {
+            width: min(88%, 1120px, 168vh);
+            margin: 4vh auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(12px, 1.5vw, 22px);
+        }
+
+        /* Individual squares */
+        .tile {
+            aspect-ratio: 1;
+            background: var(--green);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            container-type: inline-size;
+        }
+
+        /* Name */
+        .name {
+            font-size: 10cqw;
+            font-weight: 500;
+            margin-bottom: 5cqw;
+        }
+
+        /* Academic title and university */
+        .info {
+            font-size: 6.2cqw;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        /* Phone layout */
+        @media (max-width: 760px) {
+            main {
+                width: min(90%, 520px);
+                grid-template-columns: repeat(2, 1fr);
+                margin: 20px auto;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Ming Chien Lo</h1>
-    <p>Professor of Economics</p>
-    <p>Metropolitan State University</p>
-    <p>Website under construction.</p>
+
+    <main>
+
+        <!-- Square 1 -->
+        <div class="tile">
+            <div class="name">Ming Chien Lo</div>
+            <div class="info">Professor of Economics</div>
+            <div class="info">Metro State University</div>
+        </div>
+
+        <!-- Square 2 -->
+        <div class="tile"></div>
+
+        <!-- Square 3 -->
+        <div class="tile"></div>
+
+        <!-- Square 4 -->
+        <div class="tile"></div>
+
+        <!-- Square 5 -->
+        <div class="tile"></div>
+
+        <!-- Square 6 -->
+        <div class="tile"></div>
+
+        <!-- Square 7 -->
+        <div class="tile"></div>
+
+        <!-- Square 8 -->
+        <div class="tile"></div>
+
+    </main>
+
 </body>
 </html>
